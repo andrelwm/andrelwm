@@ -1,7 +1,6 @@
 - 👋 Ooi, me chamo André!
 - 👀 Tenho interesse em análise e desenvolvimento de sistemas em geral;
-- 🌱 Estou aprendendo muita coisa ultimamente: HTML, CSS, JS, Python, PL/SQL, Oracle..
-- 💞️ Tenho criado muita intimidade com Análise de Dados;
+- 🌱 Experiência em Python, PL/SQL, Oracle, MySQL
 - 📫 Pode me achar em vários lugares mas de preferência aqui :)
 
 Formado em Análise e Desenvolvimento de Sistemas pela UniFBV Wyden. Atualmente sou Analista Desenvolvedor Júnior na Fundação Altino Ventura.
